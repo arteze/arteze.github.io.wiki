@@ -1,1 +1,1 @@
-La Wiki de Otecald.
+La Wiki de [[Otecald]].
