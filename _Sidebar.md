@@ -1,3 +1,2 @@
 - [[Home]]
-- [[Barra lateral]]
 - [[Bienvenido]]
