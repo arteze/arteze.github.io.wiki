@@ -1,1 +1,1 @@
-- [[Home]]
+- [[Principal|Home]]
