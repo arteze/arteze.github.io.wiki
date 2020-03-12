@@ -1,1 +1,3 @@
 - [[Principal|Home]]
+- [[ArtEze]]
+- [[Otecald]]
