@@ -1,1 +1,1 @@
-La Wiki de [[ArtEze]].
+La Wiki de [[ArtEze|Home]].
