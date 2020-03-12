@@ -1,1 +1,3 @@
-La Wiki de [[ArtEze|Home]].
+ - [[Página principal|Home]]
+ - [[ArtEze]]
+ - [[Otecald]]
