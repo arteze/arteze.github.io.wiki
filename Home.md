@@ -13,5 +13,3 @@
 ### También puedes mirar
  - [[ArtEze]]
  - [[Otecald]]
-
-Actualizar esta página [[Home]]
