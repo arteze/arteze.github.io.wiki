@@ -5,7 +5,6 @@ Yo soy ArtEze:
 ### También puedes mirar
  - [[Otecald]]
 
-
 ### Enlaces útiles
  - Actualizar esta página: [[ArtEze]]
  - Página principal de esta wiki: [[Home]]
