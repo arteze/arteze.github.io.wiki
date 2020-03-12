@@ -1,3 +1,1 @@
- - [[Página principal|Home]]
- - [[ArtEze]]
- - [[Otecald]]
+[[Página principal|Home]] - [[ArtEze]] - [[Otecald]]
