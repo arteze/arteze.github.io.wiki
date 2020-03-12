@@ -1,3 +1,3 @@
 Yo soy ArtEze:
 
-- https://plus.google.com/+EzequielParenti
+- https://es.stackoverflow.com/users/13558/arteze?tab=answers&sort=activity
